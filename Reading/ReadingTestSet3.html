@@ -3054,6 +3054,13 @@ if (
     similarity = 1;
 }
 
+if (
+    answer === "mum" &&
+    (cleanText === "mum" || cleanText === "mom")
+) {
+    similarity = 1;
+}
+
     // 忽略空格，例如：
     // dikitar 和 di kitar 可以视为相同
     // alam sekitar 和 alamsekitar 可以视为相同
