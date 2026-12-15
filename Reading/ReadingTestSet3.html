@@ -3055,6 +3055,13 @@ if (
 }
 
 if (
+    answer === "verbs" &&
+    cleanText.includes("make sentences using the words")
+) {
+    similarity = 1;
+}
+
+if (
     answer === "mum" &&
     (cleanText === "mum" || cleanText === "mom")
 ) {
@@ -3067,6 +3074,49 @@ if (
 ) {
     similarity = 1;
 }
+
+if (
+    answer === "grammar" &&
+    (cleanText === "grammar" || cleanText === "grandma")
+) {
+    similarity = 1;
+}
+
+if (
+    answer === "whose" &&
+    (cleanText === "whose" || cleanText === "who's")
+) {
+    similarity = 1;
+}
+
+if (
+    answer === "verbs" &&
+    (cleanText === "verbs" || cleanText === "word")
+) {
+    similarity = 1;
+}
+
+if (
+    answer === "verbs" &&
+    (cleanText === "verbs" || cleanText === "words")
+) {
+    similarity = 1;
+}
+
+if (
+    answer === "centre" &&
+    (cleanText === "centre" || cleanText === "center")
+) {
+    similarity = 1;
+}
+
+if (
+    answer === "mr" &&
+    (cleanText === "mr" || cleanText === "mister")
+) {
+    similarity = 1;
+}
+
 
     // 忽略空格，例如：
     // dikitar 和 di kitar 可以视为相同
